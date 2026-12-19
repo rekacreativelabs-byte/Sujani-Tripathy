@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sujani Tripathy | Senior Wellness &amp; Lifestyle Coach, Sambalpur</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Weight loss and healthy weight gain coaching with Sujani Tripathy, Senior Wellness &amp; Lifestyle Coach in Sambalpur. Free consultation, diet plans and online coaching.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f7f1;--surf:#ffffff;--ink:#14201b;--mut:#55655d;
+  --g:#0f4a37;--g2:#1c6b50;--gold:#e8a23b;--gold2:#f5be62;
+  --line:#d9e2d9;--hero:#0f4a37;--heroink:#f4f7f1;
+  --shadow:0 12px 32px rgba(15,74,55,.08);
+  --shadow-lg:0 22px 48px rgba(10,42,32,.16);
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0d1612;--surf:#15221c;--ink:#eaf1ec;--mut:#9fb2a8;
+    --g:#5fc09a;--g2:#7fd1b0;--line:#26362d;--hero:#0a2a20;
+    --shadow:0 12px 32px rgba(0,0,0,.3);
+    --shadow-lg:0 22px 48px rgba(0,0,0,.45);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0d1612;--surf:#15221c;--ink:#eaf1ec;--mut:#9fb2a8;
+  --g:#5fc09a;--g2:#7fd1b0;--line:#26362d;--hero:#0a2a20;
+  --shadow:0 12px 32px rgba(0,0,0,.3);
+  --shadow-lg:0 22px 48px rgba(0,0,0,.45);
+  color-scheme:dark;
+}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 "DM Sans",system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:0 0 .5em;font-weight:700}
+h1{font-size:clamp(2.25rem,5.5vw,4rem);letter-spacing:-.02em}
+h2{font-size:clamp(1.7rem,3.6vw,2.6rem);letter-spacing:-.015em}
+h3{font-size:1.25rem}
+p{margin:0 0 1em}
+a{color:inherit}
+img{display:block;max-width:100%}
+.w{max-width:1140px;margin:auto;padding:0 20px}
+section{padding:80px 0;position:relative}
+.mut{color:var(--mut)}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--gold);margin-bottom:14px;
+}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--gold);border-radius:2px}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:32px}
+.section-head p{margin:0;max-width:38em}
+
+/* Scroll Progress Bar */
+#scroll-progress{
+  position:fixed;top:0;left:0;height:3px;width:0%;z-index:60;
+  background:linear-gradient(90deg,var(--gold),var(--gold2),#25d366);
+  transition:width .1s linear;
+}
+
+/* Buttons */
+.btn{
+  position:relative;overflow:hidden;
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  border:0;cursor:pointer;font:700 1rem "DM Sans",sans-serif;
+  padding:14px 26px;border-radius:999px;background:var(--gold);color:#1b1405;
+  text-decoration:none;transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s ease,background .25s ease;
+  box-shadow:0 6px 18px rgba(232,162,59,.26);
+}
+.btn::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(120deg,transparent 0%,rgba(255,255,255,.35) 50%,transparent 100%);
+  transform:translateX(-120%);transition:transform .65s ease;
+}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(232,162,59,.35)}
+.btn:hover::after{transform:translateX(120%)}
+.btn:active{transform:translateY(-1px)}
+.btn.o{background:transparent;border:2px solid currentColor;color:inherit;box-shadow:none}
+.btn.o:hover{background:color-mix(in srgb,currentColor 8%,transparent);box-shadow:none}
+.btn.wa{background:#25d366;color:#052e14;box-shadow:0 6px 18px rgba(37,211,102,.28)}
+.btn.wa:hover{box-shadow:0 12px 26px rgba(37,211,102,.38)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* Header */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:40;
+  padding-top:env(safe-area-inset-top,0px);
+  background:color-mix(in srgb,var(--bg) 84%,transparent);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+  transition:box-shadow .3s ease,background .3s ease;
+}
+header.scrolled{box-shadow:0 8px 28px rgba(0,0,0,.08)}
+nav{display:flex;align-items:center;justify-content:space-between;height:66px;gap:12px}
+.logo{font:700 1.25rem Fraunces,serif;text-decoration:none;color:var(--g);display:flex;align-items:center;gap:8px;white-space:nowrap}
+.logo-dot{width:10px;height:10px;border-radius:50%;background:var(--gold);display:inline-block;animation:pulseDot 2.4s infinite}
+.links{display:flex;gap:16px;align-items:center;font-size:.92rem}
+.links a{text-decoration:none;position:relative;padding:4px 0;transition:color .2s}
+.links a:not(.btn)::after{
+  content:"";position:absolute;left:0;bottom:0;width:0;height:2px;
+  background:var(--gold);border-radius:2px;transition:width .25s ease;
+}
+.links a:not(.btn):hover::after,.links a.active:not(.btn)::after{width:100%}
+.links a:not(.btn):hover,.links a.active:not(.btn){color:var(--g2)}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:8px 12px;font-size:1.1rem;cursor:pointer}
+@media(max-width:980px){
+  .menu{display:block}
+  .links{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:var(--bg);flex-direction:column;align-items:flex-start;
+    padding:16px 20px;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+  }
+  .links.open{display:flex;animation:slideDown .25s ease}
+}
+
+/* Hero */
+.hero{
+  background:radial-gradient(circle at 80% 20%,rgba(232,162,59,.14),transparent 45%),
+             radial-gradient(circle at 15% 85%,rgba(37,211,102,.10),transparent 40%),
+             var(--hero);
+  color:var(--heroink);padding:132px 0 88px;overflow:hidden;position:relative;
+}
+.hero-orb{
+  position:absolute;border-radius:50%;filter:blur(60px);pointer-events:none;opacity:.35;
+  animation:floatOrb 12s ease-in-out infinite alternate;
+}
+.hero-orb.one{width:320px;height:320px;background:#1c6b50;top:-80px;right:-60px}
+.hero-orb.two{width:240px;height:240px;background:#e8a23b;bottom:-80px;left:-60px;animation-delay:-5s}
+.hero .w{display:grid;grid-template-columns:1.18fr .82fr;gap:44px;align-items:center;position:relative;z-index:1}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:6px 14px;border-radius:999px;
+  background:rgba(255,255,255,.1);border:1px solid rgba(232,162,59,.45);
+  color:var(--gold2);font-size:.85rem;font-weight:600;margin-bottom:18px;
+  backdrop-filter:blur(8px);
+}
+.hero p.lead{font-size:1.15rem;max-width:34em;opacity:.92}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.stats{display:flex;gap:28px;margin-top:38px;flex-wrap:wrap}
+.stats div{font-size:.9rem;opacity:.9}
+.stats strong{display:block;font:700 1.9rem Fraunces,serif;color:var(--gold)}
+
+/* Hero Photo Frame */
+.photo-wrap{position:relative;max-width:380px;margin:auto;width:100%}
+.photo{
+  aspect-ratio:4/5;border-radius:200px 200px 28px 28px;
+  background:linear-gradient(160deg,#1c6b50,#0a2a20);
+  border:3px solid var(--gold);
+  overflow:hidden;position:relative;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);
+  animation:floatCard 6s ease-in-out infinite;
+}
+.photo img{
+  width:100%;height:100%;object-fit:cover;object-position:center top;
+  transition:transform .7s cubic-bezier(.22,1,.36,1);
+}
+.photo:hover img{transform:scale(1.04)}
+.photo-caption{
+  position:absolute;left:14px;right:14px;bottom:14px;
+  background:rgba(10,42,32,.86);backdrop-filter:blur(10px);
+  border:1px solid rgba(232,162,59,.4);border-radius:16px;
+  padding:10px 14px;color:#fff;text-align:center;
+}
+.photo-caption strong{display:block;font:700 1rem Fraunces,serif;color:var(--gold2)}
+.photo-caption span{font-size:.78rem;opacity:.88}
+.floating-pill{
+  position:absolute;top:24px;left:-18px;
+  background:var(--surf);color:var(--ink);
+  padding:10px 14px;border-radius:16px;font-size:.82rem;font-weight:700;
+  box-shadow:0 12px 28px rgba(0,0,0,.22);border:1px solid var(--line);
+  display:flex;align-items:center;gap:8px;
+  animation:floatPill 5s ease-in-out infinite alternate;
+}
+@media(max-width:850px){
+  .hero .w{grid-template-columns:1fr}
+  .photo-wrap{max-width:310px;margin-top:16px}
+  .floating-pill{left:8px;top:12px}
+}
+
+/* Grids & Cards */
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{
+  background:var(--surf);border:1px solid var(--line);border-radius:20px;padding:24px;
+  box-shadow:var(--shadow);
+  transition:transform .32s cubic-bezier(.22,1,.36,1),box-shadow .32s ease,border-color .32s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:color-mix(in srgb,var(--gold) 55%,var(--line))}
+.card .ic{
+  font-size:1.85rem;margin-bottom:10px;display:inline-block;
+  transition:transform .3s cubic-bezier(.22,1,.36,1);
+}
+.card:hover .ic{transform:scale(1.16) rotate(-4deg)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+
+/* Coach Spotlight & Gallery (CEO) */
+.coach-showcase{margin-top:44px;padding-top:36px;border-top:1px solid var(--line)}
+.marquee-wrap{
+  overflow:hidden;position:relative;margin-top:18px;
+  mask-image:linear-gradient(90deg,transparent,black 6%,black 94%,transparent);
+  -webkit-mask-image:linear-gradient(90deg,transparent,black 6%,black 94%,transparent);
+}
+.marquee-track{
+  display:flex;gap:16px;width:max-content;
+  animation:marqueeScroll 46s linear infinite;
+}
+.marquee-wrap:hover .marquee-track{animation-play-state:paused}
+.ceo-shot{
+  width:210px;height:270px;flex:0 0 auto;border-radius:18px;overflow:hidden;
+  border:2px solid var(--line);background:var(--surf);cursor:pointer;position:relative;
+  transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease;
+}
+.ceo-shot:hover{transform:translateY(-4px) scale(1.02);border-color:var(--gold);box-shadow:var(--shadow-lg)}
+.ceo-shot img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.ceo-shot .zoom-tag{
+  position:absolute;right:10px;bottom:10px;background:rgba(15,74,55,.85);color:#fff;
+  font-size:.75rem;padding:4px 10px;border-radius:999px;opacity:0;transition:opacity .25s;
+}
+.ceo-shot:hover .zoom-tag{opacity:1}
+
+.poster-banner{
+  margin-top:28px;display:grid;grid-template-columns:1fr 1.2fr;gap:24px;align-items:center;
+  background:linear-gradient(135deg,color-mix(in srgb,var(--g) 10%,var(--surf)),var(--surf));
+  border:1px solid color-mix(in srgb,var(--gold) 40%,var(--line));border-radius:22px;padding:24px;
+}
+.poster-banner img{
+  border-radius:14px;max-height:340px;width:100%;object-fit:contain;cursor:pointer;
+  box-shadow:0 12px 28px rgba(0,0,0,.12);transition:transform .3s ease;
+}
+.poster-banner img:hover{transform:scale(1.02)}
+@media(max-width:760px){.poster-banner{grid-template-columns:1fr}}
+
+/* Programs */
+.prog{border-top:5px solid var(--g);display:flex;flex-direction:column}
+.prog.hot{
+  border-top-color:var(--gold);
+  box-shadow:0 16px 38px rgba(232,162,59,.18);
+  position:relative;
+}
+.hot-badge{
+  position:absolute;top:-13px;right:18px;
+  background:linear-gradient(90deg,var(--gold),var(--gold2));color:#1b1405;
+  font-size:.75rem;font-weight:700;padding:4px 12px;border-radius:999px;
+  box-shadow:0 4px 12px rgba(232,162,59,.35);
+}
+.price{font:700 2.1rem Fraunces,serif;color:var(--g);margin:6px 0}
+.price small{font:400 .9rem "DM Sans";color:var(--mut)}
+.prog ul{padding-left:18px;margin:12px 0 22px;color:var(--mut);flex:1}
+.prog li{margin-bottom:6px}
+
+/* Free Tools */
+.tools{background:var(--surf);border-block:1px solid var(--line)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.tab{
+  border:1px solid var(--line);background:var(--bg);color:var(--ink);
+  padding:10px 18px;border-radius:999px;cursor:pointer;font:500 .95rem "DM Sans";
+  transition:all .2s ease;
+}
+.tab:hover{border-color:var(--g)}
+.tab[aria-selected="true"]{background:var(--g);color:#fff;border-color:var(--g);transform:translateY(-1px)}
+:root[data-theme="dark"] .tab[aria-selected="true"]{color:#06130d}
+.panel{display:none}
+.panel.on{display:block;animation:fadeUp .35s ease}
+label{display:block;font-weight:500;font-size:.9rem;margin:12px 0 4px}
+input,select,textarea{
+  width:100%;font:inherit;color:var(--ink);background:var(--bg);
+  border:1px solid var(--line);border-radius:12px;padding:12px;
+  transition:border-color .2s,box-shadow .2s;
+}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--g);box-shadow:0 0 0 3px color-mix(in srgb,var(--g) 18%,transparent)}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+@media(max-width:600px){.fr{grid-template-columns:1fr}}
+.res{margin-top:18px;padding:18px;border-radius:14px;background:var(--bg);border:1px dashed var(--g);min-height:60px}
+.big{font:700 2.3rem Fraunces,serif;color:var(--g)}
+.bar{height:12px;border-radius:9px;background:linear-gradient(90deg,#5aa9e6 0 18%,#3fb37f 18% 50%,#e8a23b 50% 70%,#d9534f 70%);position:relative;margin:12px 0}
+.bar i{position:absolute;top:-5px;width:6px;height:22px;background:var(--ink);border-radius:3px;transition:left .6s cubic-bezier(.22,1,.36,1)}
+
+/* Reviews & Transformations (REV) */
+.rev-grid{
+  display:grid;gap:18px;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+}
+.rev-card{
+  background:var(--surf);border:1px solid var(--line);border-radius:20px;overflow:hidden;
+  box-shadow:var(--shadow);cursor:pointer;position:relative;
+  transition:transform .32s cubic-bezier(.22,1,.36,1),box-shadow .32s ease,border-color .32s ease;
+}
+.rev-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--gold)}
+.rev-img-box{aspect-ratio:4/3;overflow:hidden;background:var(--bg);position:relative}
+.rev-img-box img{
+  width:100%;height:100%;object-fit:cover;object-position:center top;
+  transition:transform .5s cubic-bezier(.22,1,.36,1);
+}
+.rev-card:hover .rev-img-box img{transform:scale(1.06)}
+.rev-badge{
+  position:absolute;top:10px;left:10px;
+  background:rgba(15,74,55,.88);color:#fff;font-size:.74rem;font-weight:700;
+  padding:4px 10px;border-radius:999px;backdrop-filter:blur(6px);
+}
+.rev-meta{padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.rev-meta span{font-size:.86rem;font-weight:600;color:var(--ink)}
+.rev-meta small{color:var(--gold);font-weight:700}
+.rev-card.hidden-rev{display:none}
+.rev-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:26px}
+
+/* Lightbox Modal */
+#lightbox{
+  position:fixed;inset:0;z-index:100;background:rgba(8,18,14,.92);
+  backdrop-filter:blur(10px);display:none;align-items:center;justify-content:center;
+  padding:20px;opacity:0;transition:opacity .25s ease;
+}
+#lightbox.open{display:flex;opacity:1}
+#lightbox img{
+  max-width:min(92vw,900px);max-height:82vh;border-radius:16px;
+  box-shadow:0 24px 64px rgba(0,0,0,.6);object-fit:contain;
+  animation:zoomIn .25s cubic-bezier(.22,1,.36,1);
+}
+.lb-btn{
+  position:fixed;background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.25);
+  width:46px;height:46px;border-radius:50%;font-size:1.3rem;cursor:pointer;
+  display:grid;place-items:center;transition:background .2s,transform .2s;
+}
+.lb-btn:hover{background:var(--gold);color:#1b1405;transform:scale(1.08)}
+#lb-close{top:20px;right:20px}
+#lb-prev{left:18px;top:50%;transform:translateY(-50%)}
+#lb-next{right:18px;top:50%;transform:translateY(-50%)}
+#lb-cap{
+  position:fixed;bottom:18px;left:50%;transform:translateX(-50%);
+  color:#fff;background:rgba(0,0,0,.55);padding:6px 16px;border-radius:999px;font-size:.88rem;
+}
+
+/* Dark Section & Footer */
+.dark{background:var(--hero);color:var(--heroink)}
+.dark .mut{color:#b9ccc2}
+.dark .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14);box-shadow:none}
+.dark .card:hover{border-color:var(--gold);background:rgba(255,255,255,.1)}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+summary{cursor:pointer;font-weight:700}
+footer{background:var(--hero);color:var(--heroink);padding:52px 0 96px;font-size:.92rem;border-top:1px solid rgba(255,255,255,.1)}
+footer .grid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+footer a{display:block;opacity:.85;text-decoration:none;padding:3px 0;transition:opacity .2s,transform .2s}
+footer a:hover{opacity:1;transform:translateX(3px)}
+
+/* Floating WhatsApp & Toast */
+.fab{
+  position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:35;
+  background:#25d366;color:#052e14;font-weight:700;padding:14px 22px;border-radius:999px;
+  text-decoration:none;box-shadow:0 10px 28px rgba(37,211,102,.4);
+  display:inline-flex;align-items:center;gap:8px;
+  transition:transform .25s ease;
+}
+.fab::before{
+  content:"";position:absolute;inset:-4px;border-radius:999px;
+  border:2px solid #25d366;opacity:.6;animation:pulseRing 2.2s infinite;
+}
+.fab:hover{transform:translateY(-3px) scale(1.03)}
+.note{font-size:.82rem;color:var(--mut)}
+#toast{
+  position:fixed;left:50%;bottom:90px;transform:translateX(-50%) translateY(10px);
+  background:var(--ink);color:var(--bg);padding:10px 20px;border-radius:12px;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:70;font-weight:500;
+}
+#toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* Scroll Reveal Animations */
+[data-reveal]{
+  opacity:0;transform:translateY(28px);
+  transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1);
+}
+[data-reveal="scale"]{transform:scale(.94) translateY(18px)}
+[data-reveal].revealed{opacity:1;transform:none}
+
+/* Keyframes */
+@keyframes floatCard{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes floatPill{0%{transform:translateY(0)}100%{transform:translateY(-8px)}}
+@keyframes floatOrb{0%{transform:translate(0,0) scale(1)}100%{transform:translate(28px,24px) scale(1.08)}}
+@keyframes pulseDot{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.4);opacity:.6}}
+@keyframes pulseRing{0%{transform:scale(1);opacity:.65}100%{transform:scale(1.18);opacity:0}}
+@keyframes marqueeScroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes slideDown{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes zoomIn{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:scale(1)}}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  [data-reveal]{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div id="scroll-progress" aria-hidden="true"></div>
+
+<header id="hdr"><div class="w"><nav>
+  <a class="logo" href="#home"><span class="logo-dot"></span>Sujani Tripathy</a>
+  <button class="menu" aria-label="Open menu" onclick="document.getElementById('lk').classList.toggle('open')">☰</button>
+  <div class="links" id="lk" onclick="this.classList.remove('open')">
+    <a href="#home">Home</a>
+    <a href="#about">Wellness Coach</a>
+    <a href="#services">Services</a>
+    <a href="#programs">Programs</a>
+    <a href="#tools">Free Tools</a>
+    <a href="#stories">Reviews</a>
+    <a href="#blog">Resources</a>
+    <a href="#contact">Contact</a>
+    <a class="btn" style="padding:9px 18px;font-size:.9rem" href="#consult">Free Consultation</a>
+    <button class="tab" id="th" aria-label="Switch light or dark theme" title="Toggle theme">◐</button>
+  </div>
+</nav></div></header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-orb one" aria-hidden="true"></div>
+  <div class="hero-orb two" aria-hidden="true"></div>
+  <div class="w">
+    <div>
+      <div class="hero-badge" data-reveal>🌿 Senior Wellness &amp; Lifestyle Coach • Sambalpur</div>
+      <h1 data-reveal style="transition-delay:.08s">Live your best life, one healthy habit at a time.</h1>
+      <p class="lead" data-reveal style="transition-delay:.16s">Personal coaching for healthy weight loss and weight gain. Simple Indian meal plans, weekly check-ins, and a coach who stays with you every step of the way.</p>
+      <div class="cta" data-reveal style="transition-delay:.24s">
+        <a class="btn" href="#consult">Book a free consultation</a>
+        <a class="btn wa" href="https://wa.me/919348428597?text=Hi%20Sujani%2C%20I%20want%20to%20start%20my%20health%20journey" target="_blank" rel="noopener">Chat on WhatsApp</a>
+      </div>
+      <div class="stats" data-reveal style="transition-delay:.32s">
+        <div><strong data-count="1000" data-suffix="+">1,000+</strong>Instagram community</div>
+        <div><strong data-count="700" data-suffix="+">700+</strong>Wellness posts shared</div>
+        <div><strong data-count="21" data-suffix="+">21+</strong>Client transformations</div>
+      </div>
+    </div>
+
+    <div class="photo-wrap" data-reveal="scale" style="transition-delay:.2s">
+      <div class="photo">
+        <img src="ceo/WhatsApp%20Image%202026-12-19%20at%205.57.49%20AM%20(1).jpeg" alt="Sujani Tripathy - Senior Wellness and Lifestyle Coach">
+        <div class="photo-caption">
+          <strong>Sujani Tripathy</strong>
+          <span>Senior Wellness &amp; Lifestyle Coach</span>
+        </div>
+      </div>
+      <div class="floating-pill">✨ Body Composition Check-Up</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT / CEO WELLNESS COACH -->
+<section id="about"><div class="w">
+  <div class="two" style="align-items:center">
+    <div data-reveal>
+      <span class="eyebrow">Meet Your Wellness Coach</span>
+      <h2>Guided by Sujani Tripathy</h2>
+      <p>Hi, I’m Sujani. I help people reach their health goals with a healthy, active lifestyle that fits real Indian families—not crash diets or short-term fixes.</p>
+      <p class="mut">My approach is built on three pillars: home-style food you actually enjoy, daily habits you can sustain, and personal accountability every week. Whether you want healthy weight loss, weight gain, women's wellness, or family nutrition, we start from where you are today.</p>
+    </div>
+    <div class="grid">
+      <div class="card" data-reveal style="transition-delay:.06s"><div class="ic">🎯</div><h3>Mission</h3><p class="mut">Make healthy living simple, joyful, and sustainable for every family.</p></div>
+      <div class="card" data-reveal style="transition-delay:.14s"><div class="ic">🌿</div><h3>Philosophy</h3><p class="mut">Balance over restriction. Real progress over perfection.</p></div>
+      <div class="card" data-reveal style="transition-delay:.22s"><div class="ic">🤝</div><h3>Why Choose Us</h3><p class="mut">Personalized Indian meal plans, weekly tracking, and direct WhatsApp support.</p></div>
+    </div>
+  </div>
+
+  <!-- Official Coach Poster -->
+  <div class="poster-banner" data-reveal>
+    <img src="ceo/WhatsApp%20Image%202026-12-19%20at%206.12.40%20AM.jpeg" alt="Sujani Tripathy Body Composition Check-Up Poster" onclick="openLightbox('ceo',15)">
+    <div>
+      <span class="eyebrow">Featured Program</span>
+      <h3>Body Composition Check-Up &amp; Personal Assessment</h3>
+      <p class="mut">Understand your body fat, muscle mass, hydration, and metabolic age before starting your plan. Available in Sambalpur and online across India.</p>
+      <div class="cta" style="margin-top:14px">
+        <a class="btn" href="#consult">Book Your Check-Up</a>
+        <button class="btn o" type="button" onclick="openLightbox('ceo',15)">View Poster</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- CEO / Wellness Coach Moments Marquee -->
+  <div class="coach-showcase" data-reveal>
+    <div class="section-head" style="margin-bottom:12px">
+      <div>
+        <span class="eyebrow">Coach in Action</span>
+        <h3>Leadership, Events &amp; Wellness Community</h3>
+      </div>
+      <p class="note">Hover to pause • Click any photo to view full screen</p>
+    </div>
+    <div class="marquee-wrap">
+      <div class="marquee-track" id="ceo-track"></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- SERVICES -->
+<section id="services" style="background:var(--surf);border-block:1px solid var(--line)"><div class="w">
+  <div class="section-head" data-reveal>
+    <div>
+      <span class="eyebrow">How I Can Help You</span>
+      <h2>Wellness Services</h2>
+    </div>
+    <p class="mut">Everything you need, from your first body composition check to your long-term healthy lifestyle.</p>
+  </div>
+  <div class="grid" id="svc"></div>
+</div></section>
+
+<!-- PROGRAMS -->
+<section id="programs"><div class="w">
+  <div class="section-head" data-reveal>
+    <div>
+      <span class="eyebrow">Coaching Plans</span>
+      <h2>Programs &amp; Packages</h2>
+    </div>
+    <p class="mut">Pick a plan that fits your goal, then confirm directly with Sujani on WhatsApp.</p>
+  </div>
+  <div class="grid">
+    <div class="card prog" data-reveal style="transition-delay:.04s">
+      <h3>30 Days Wellness</h3>
+      <div class="price">₹ ___ <small>/ month</small></div>
+      <ul><li>Custom Indian diet plan</li><li>Weekly progress check-in</li><li>Daily WhatsApp support</li></ul>
+      <a class="btn o" href="#consult" data-pk="30 Days Wellness">Join Now</a>
+    </div>
+    <div class="card prog" data-reveal style="transition-delay:.12s">
+      <h3>60 Days Wellness</h3>
+      <div class="price">₹ ___ <small>/ 2 months</small></div>
+      <ul><li>Everything in 30 days</li><li>Lifestyle &amp; habit coaching</li><li>Simple fitness guidance</li></ul>
+      <a class="btn o" href="#consult" data-pk="60 Days Wellness">Join Now</a>
+    </div>
+    <div class="card prog hot" data-reveal style="transition-delay:.20s">
+      <span class="hot-badge">★ Most Popular</span>
+      <h3>90 Days Transformation</h3>
+      <div class="price">₹ ___ <small>/ 3 months</small></div>
+      <ul><li>Full body transformation plan</li><li>Weekly video or call check-in</li><li>Healthy recipes &amp; diet charts</li></ul>
+      <a class="btn" href="#consult" data-pk="90 Days Transformation">Join Now</a>
+    </div>
+    <div class="card prog" data-reveal style="transition-delay:.28s">
+      <h3>Group &amp; Family</h3>
+      <div class="price">₹ ___ <small>/ person</small></div>
+      <ul><li>Group coaching sessions</li><li>Family &amp; kids wellness package</li><li>Shared family meal planning</li></ul>
+      <a class="btn o" href="#consult" data-pk="Group / Family">Join Now</a>
+    </div>
+  </div>
+  <p class="note" style="margin-top:16px">Update prices above anytime, or ask for package details directly on WhatsApp.</p>
+</div></section>
+
+<!-- FREE HEALTH TOOLS -->
+<section class="tools" id="tools"><div class="w">
+  <div class="section-head" data-reveal>
+    <div>
+      <span class="eyebrow">Interactive Calculators</span>
+      <h2>Free Health Tools</h2>
+    </div>
+    <p class="mut">Quick calculators to understand your body numbers before you book a consultation.</p>
+  </div>
+  <div class="tabs" role="tablist" data-reveal>
+    <button class="tab" role="tab" aria-selected="true" data-t="bmi">BMI Calculator</button>
+    <button class="tab" role="tab" aria-selected="false" data-t="cal">Calorie Target</button>
+    <button class="tab" role="tab" aria-selected="false" data-t="pro">Protein Need</button>
+    <button class="tab" role="tab" aria-selected="false" data-t="wat">Water Intake</button>
+  </div>
+
+  <div class="panel on" id="p-bmi">
+    <div class="fr"><div><label>Height (cm)</label><input id="b-h" type="number" inputmode="decimal" placeholder="165"></div><div><label>Weight (kg)</label><input id="b-w" type="number" inputmode="decimal" placeholder="68"></div></div>
+    <button class="btn" style="margin-top:14px" onclick="bmi()">Calculate BMI</button>
+    <div class="res" id="r-bmi">Enter height and weight.</div>
+  </div>
+
+  <div class="panel" id="p-cal">
+    <div class="fr">
+      <div><label>Gender</label><select id="c-g"><option value="m">Male</option><option value="f">Female</option></select></div>
+      <div><label>Age</label><input id="c-a" type="number" placeholder="28"></div>
+      <div><label>Height (cm)</label><input id="c-h" type="number" placeholder="165"></div>
+      <div><label>Weight (kg)</label><input id="c-w" type="number" placeholder="68"></div>
+      <div><label>Activity</label><select id="c-act"><option value="1.2">Little or no exercise</option><option value="1.375">Light, 1 to 3 days a week</option><option value="1.55" selected>Moderate, 3 to 5 days</option><option value="1.725">Hard, 6 to 7 days</option></select></div>
+      <div><label>Goal</label><select id="c-goal"><option value="-500">Lose weight</option><option value="0" selected>Maintain</option><option value="400">Gain weight</option></select></div>
+    </div>
+    <button class="btn" style="margin-top:14px" onclick="cal()">Calculate Calories</button>
+    <div class="res" id="r-cal">Enter your details.</div>
+  </div>
+
+  <div class="panel" id="p-pro">
+    <div class="fr"><div><label>Weight (kg)</label><input id="p-w" type="number" placeholder="68"></div><div><label>Goal</label><select id="p-g"><option value="0.8">General health</option><option value="1.2">Weight loss</option><option value="1.6">Muscle or weight gain</option></select></div></div>
+    <button class="btn" style="margin-top:14px" onclick="pro()">Calculate Protein</button>
+    <div class="res" id="r-pro">Enter your weight.</div>
+  </div>
+
+  <div class="panel" id="p-wat">
+    <div class="fr"><div><label>Weight (kg)</label><input id="w-w" type="number" placeholder="68"></div><div><label>Exercise minutes per day</label><input id="w-m" type="number" placeholder="30"></div></div>
+    <button class="btn" style="margin-top:14px" onclick="wat()">Calculate Water</button>
+    <div class="res" id="r-wat">Enter your weight.</div>
+  </div>
+  <p class="note" style="margin-top:14px">These tools give general estimates and are not medical advice.</p>
+</div></section>
+
+<!-- CLIENT REVIEWS & TRANSFORMATIONS (REV) -->
+<section id="stories"><div class="w">
+  <div class="section-head" data-reveal>
+    <div>
+      <span class="eyebrow">Real People, Real Results</span>
+      <h2>Client Reviews &amp; Transformations</h2>
+    </div>
+    <p class="mut">21 real transformation stories from our wellness community. Click any card to view full size.</p>
+  </div>
+
+  <div class="rev-grid" id="rev-grid"></div>
+
+  <div class="rev-actions" data-reveal>
+    <button class="btn" id="toggle-rev" type="button" onclick="toggleReviews()">Show All 21 Transformations</button>
+    <a class="btn o" href="https://www.instagram.com/sujani.tripathy.25" target="_blank" rel="noopener">See More on Instagram</a>
+  </div>
+  <p class="note" style="margin-top:12px">Disclaimer: Results may vary from person to person depending on consistency, nutrition, and lifestyle.</p>
+</div></section>
+
+<!-- WELLNESS BLOG / RESOURCES -->
+<section class="dark" id="blog"><div class="w">
+  <div class="section-head" data-reveal>
+    <div>
+      <span class="eyebrow">Learn &amp; Grow</span>
+      <h2>Free Wellness Resources</h2>
+    </div>
+    <p class="mut">Simple tips, recipes, and guides. Message on WhatsApp for your free starter guide.</p>
+  </div>
+  <div class="grid">
+    <div class="card" data-reveal style="transition-delay:.05s"><div class="ic">🥗</div><h3>Weight Loss Tips</h3><p class="mut">Eat protein first, walk 15 minutes after meals, and sleep seven hours.</p></div>
+    <div class="card" data-reveal style="transition-delay:.12s"><div class="ic">🥜</div><h3>Healthy Weight Gain</h3><p class="mut">Add nutrient-dense foods like nuts, ghee, and paneer with regular meals.</p></div>
+    <div class="card" data-reveal style="transition-delay:.19s"><div class="ic">💪</div><h3>Protein Education</h3><p class="mut">Dal, eggs, curd, soy, and sprouts can all build your daily protein target.</p></div>
+    <div class="card" data-reveal style="transition-delay:.26s"><div class="ic">🍲</div><h3>Healthy Indian Recipes</h3><p class="mut">Simple, tasty home-cooked meals that fit your daily wellness plan.</p></div>
+  </div>
+</div></section>
+
+<!-- CONSULTATION -->
+<section id="consult"><div class="w two" style="align-items:start">
+  <div data-reveal>
+    <span class="eyebrow">Start Today</span>
+    <h2>Book a Free Consultation</h2>
+    <p class="mut">Fill in your details and your message opens directly in WhatsApp, ready to send to Sujani. No account needed.</p>
+    <p class="mut">Prefer to talk right now? Call or message <b>9348428597</b>.</p>
+  </div>
+  <form class="card" id="cf" data-reveal style="transition-delay:.1s" onsubmit="return send(event,'Free Consultation')">
+    <div class="fr">
+      <div><label>Full name</label><input name="Name" required></div>
+      <div><label>Mobile number</label><input name="Mobile" type="tel" inputmode="numeric" pattern="[0-9]{10}" placeholder="10 digits" required></div>
+      <div><label>Age</label><input name="Age" type="number" required></div>
+      <div><label>Gender</label><select name="Gender"><option>Female</option><option>Male</option><option>Other</option></select></div>
+      <div><label>Height (cm)</label><input name="Height" type="number"></div>
+      <div><label>Current weight (kg)</label><input name="Current weight" type="number"></div>
+      <div><label>Target weight (kg)</label><input name="Target weight" type="number"></div>
+      <div><label>Goal</label><select name="Goal"><option>Weight loss</option><option>Healthy weight gain</option><option>General wellness</option><option>Family wellness</option></select></div>
+    </div>
+    <label>Health and lifestyle preferences</label>
+    <textarea name="Preferences" rows="3" placeholder="Veg or non-veg, health issues, daily routine"></textarea>
+    <label>Preferred consultation time</label>
+    <input name="Preferred time" placeholder="e.g. Evening after 6 PM">
+    <button class="btn wa" style="margin-top:16px;width:100%">Send on WhatsApp</button>
+  </form>
+</div></section>
+
+<!-- CONTACT -->
+<section id="contact" style="background:var(--surf);border-top:1px solid var(--line)"><div class="w two">
+  <div data-reveal>
+    <span class="eyebrow">Get in Touch</span>
+    <h2>Contact Us</h2>
+    <p><b>Phone &amp; WhatsApp:</b> <a href="tel:+919348428597">9348428597</a></p>
+    <p><b>Email:</b> <a href="mailto:Sujani1243@gmail.com">Sujani1243@gmail.com</a></p>
+    <p><b>Address:</b> Lifecare Gali, left side of SS Kidney Hospital, Sambalpur</p>
+    <div class="cta">
+      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=SS+Kidney+Hospital+Sambalpur">Open in Google Maps</a>
+      <a class="btn o" target="_blank" rel="noopener" href="https://www.instagram.com/sujani.tripathy.25">Instagram</a>
+    </div>
+  </div>
+  <form class="card" data-reveal style="transition-delay:.1s" onsubmit="return send(event,'Contact message')">
+    <label>Name</label><input name="Name" required>
+    <label>Mobile</label><input name="Mobile" type="tel" required>
+    <label>Message</label><textarea name="Message" rows="3" required></textarea>
+    <button class="btn wa" style="margin-top:14px;width:100%">Send on WhatsApp</button>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="w"><div class="grid">
+  <div><h3>Sujani Tripathy</h3><p style="opacity:.8">Senior Wellness &amp; Lifestyle Coach. Live your best life with healthy, sustainable habits.</p></div>
+  <div><a href="#about">Wellness Coach</a><a href="#services">Services</a><a href="#programs">Programs</a><a href="#stories">Client Reviews</a><a href="#tools">Free Tools</a></div>
+  <div><details><summary>Legal and disclaimers</summary><p style="opacity:.85;margin-top:8px">Health and medical disclaimer: coaching is for general wellness and is not a substitute for medical advice. Consult your doctor before changing diet or exercise, especially with a medical condition.</p></details></div>
+</div><p style="opacity:.6;margin-top:24px">© 2026 Sujani Tripathy. All rights reserved.</p></div></footer>
+
+<a class="fab" href="https://wa.me/919348428597?text=Hi%20Sujani" target="_blank" rel="noopener">💬 WhatsApp</a>
+<div id="toast" role="status"></div>
+
+<!-- Lightbox -->
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" onclick="if(event.target===this)closeLightbox()">
+  <button class="lb-btn" id="lb-close" aria-label="Close" onclick="closeLightbox()">✕</button>
+  <button class="lb-btn" id="lb-prev" aria-label="Previous" onclick="stepLightbox(-1)">‹</button>
+  <img id="lb-img" src="" alt="">
+  <button class="lb-btn" id="lb-next" aria-label="Next" onclick="stepLightbox(1)">›</button>
+  <div id="lb-cap"></div>
+</div>
+
+<script>
+var $=function(i){return document.getElementById(i)},N=function(i){return parseFloat($(i).value)};
+
+/* Services */
+var S=[
+  ["⚖️","Healthy Weight Management","Steady, healthy fat loss with a plan you can keep."],
+  ["💪","Healthy Weight Gain","Build healthy weight and strength with the right foods."],
+  ["🌸","Women's Wellness","Nutrition and lifestyle support tailored for every stage."],
+  ["📋","Personalized Diet Plans","Daily Indian meal plans and easy-to-follow charts."],
+  ["🌅","Lifestyle & Healthy Habits","Sleep, stress, and daily routines that support results."],
+  ["🏃","Energy & Fitness","Simple routines for home or the gym to boost stamina."],
+  ["👨‍👩‍👧","Kids & Family Nutrition","Balanced nutrition that works for the whole family."],
+  ["✨","Skin & Digestive Wellness","Nourish your gut and skin naturally from within."],
+  ["🛡️","Immune Health Support","Daily nutrition habits to strengthen natural immunity."],
+  ["📈","Weekly Progress Tracking","Body composition reviews and check-ins so you never drift."]
+];
+$("svc").innerHTML=S.map(function(s,idx){
+  return '<div class="card" data-reveal style="transition-delay:'+((idx%4)*0.07)+'s"><div class="ic">'+s[0]+'</div><h3>'+s[1]+'</h3><p class="mut" style="margin:0">'+s[2]+'</p></div>';
+}).join("");
+
+/* CEO / Wellness Coach Gallery (ceo/) */
+var CEO_FILES=[
+  "WhatsApp Image 2026-12-19 at 5.57.49 AM (1).jpeg",
+  "WhatsApp Image 2026-12-19 at 5.57.49 AM.jpeg",
+  "WhatsApp Image 2026-12-19 at 5.57.50 AM.jpeg",
+  "WhatsApp Image 2026-12-19 at 5.57.50 AM (1).jpeg",
+  "WhatsApp Image 2026-12-19 at 5.57.50 AM (2).jpeg",
+  "WhatsApp Image 2026-12-19 at 5.57.51 AM.jpeg",
+  "WhatsApp Image 2026-12-19 at 5.57.51 AM (1).jpeg",
+  "WhatsApp Image 2026-12-19 at 5.57.51 AM (2).jpeg",
+  "WhatsApp Image 2026-12-19 at 5.57.52 AM.jpeg",
+  "WhatsApp Image 2026-12-19 at 5.57.52 AM (1).jpeg",
+  "WhatsApp Image 2026-12-19 at 5.57.54 AM.jpeg",
+  "WhatsApp Image 2026-12-19 at 5.57.55 AM.jpeg",
+  "WhatsApp Image 2026-12-19 at 5.57.55 AM (1).jpeg",
+  "WhatsApp Image 2026-12-19 at 5.57.55 AM (2).jpeg",
+  "WhatsApp Image 2026-12-19 at 5.57.56 AM.jpeg",
+  "WhatsApp Image 2026-12-19 at 6.12.40 AM.jpeg"
+];
+var ceoItems=CEO_FILES.map(function(f,i){
+  return {src:"ceo/"+encodeURIComponent(f),cap:"Sujani Tripathy • Wellness Coach ("+(i+1)+"/"+CEO_FILES.length+")"};
+});
+function renderCeoMarquee(){
+  var html=ceoItems.concat(ceoItems).map(function(item,idx){
+    var realIdx=idx%ceoItems.length;
+    return '<div class="ceo-shot" onclick="openLightbox(\'ceo\','+realIdx+')">'
+      +'<img loading="lazy" src="'+item.src+'" alt="Wellness Coach Sujani Tripathy">'
+      +'<span class="zoom-tag">View</span></div>';
+  }).join("");
+  $("ceo-track").innerHTML=html;
+}
+renderCeoMarquee();
+
+/* Client Reviews / Transformations (rev/) */
+var REV_FILES=[
+  "WhatsApp Image 2026-12-19 at 6.06.18 AM.jpeg",
+  "WhatsApp Image 2026-12-19 at 6.06.18 AM (1).jpeg",
+  "WhatsApp Image 2026-12-19 at 6.06.19 AM.jpeg",
+  "WhatsApp Image 2026-12-19 at 6.06.19 AM (1).jpeg",
+  "WhatsApp Image 2026-12-19 at 6.06.19 AM (2).jpeg",
+  "WhatsApp Image 2026-12-19 at 6.06.20 AM.jpeg",
+  "WhatsApp Image 2026-12-19 at 6.06.20 AM (1).jpeg",
+  "WhatsApp Image 2026-12-19 at 6.06.21 AM.jpeg",
+  "WhatsApp Image 2026-12-19 at 6.06.21 AM (1).jpeg",
+  "WhatsApp Image 2026-12-19 at 6.06.21 AM (2).jpeg",
+  "WhatsApp Image 2026-12-19 at 6.06.22 AM.jpeg",
+  "WhatsApp Image 2026-12-19 at 6.06.22 AM (1).jpeg",
+  "WhatsApp Image 2026-12-19 at 6.06.22 AM (2).jpeg",
+  "WhatsApp Image 2026-12-19 at 6.06.23 AM.jpeg",
+  "WhatsApp Image 2026-12-19 at 6.06.23 AM (1).jpeg",
+  "WhatsApp Image 2026-12-19 at 6.06.23 AM (2).jpeg",
+  "WhatsApp Image 2026-12-19 at 6.06.24 AM.jpeg",
+  "WhatsApp Image 2026-12-19 at 6.06.24 AM (1).jpeg",
+  "WhatsApp Image 2026-12-19 at 6.06.24 AM (2).jpeg",
+  "WhatsApp Image 2026-12-19 at 6.06.25 AM.jpeg",
+  "WhatsApp Image 2026-12-19 at 6.06.25 AM (1).jpeg"
+];
+var revItems=REV_FILES.map(function(f,i){
+  return {src:"rev/"+encodeURIComponent(f),cap:"Client Transformation & Review #"+(i+1)};
+});
+var INITIAL_REV=6, showingAllRev=false;
+$("rev-grid").innerHTML=revItems.map(function(item,i){
+  var hidden=i>=INITIAL_REV?" hidden-rev":"";
+  return '<article class="rev-card'+hidden+'" data-reveal style="transition-delay:'+((i%3)*0.07)+'s" onclick="openLightbox(\'rev\','+i+')">'
+    +'<div class="rev-img-box"><img loading="lazy" src="'+item.src+'" alt="Client transformation review '+(i+1)+'"><span class="rev-badge">Verified Transformation</span></div>'
+    +'<div class="rev-meta"><span>Transformation #'+(i+1)+'</span><small>★★★★★</small></div>'
+    +'</article>';
+}).join("");
+
+function toggleReviews(){
+  showingAllRev=!showingAllRev;
+  document.querySelectorAll(".rev-card").forEach(function(el,idx){
+    if(idx>=INITIAL_REV){
+      el.classList.toggle("hidden-rev",!showingAllRev);
+      if(showingAllRev) el.classList.add("revealed");
+    }
+  });
+  $("toggle-rev").textContent=showingAllRev?"Show Fewer":"Show All 21 Transformations";
+}
+
+/* Lightbox */
+var lbGroup="rev",lbIndex=0;
+function openLightbox(group,idx){
+  lbGroup=group;lbIndex=idx;
+  updateLightbox();
+  $("lightbox").classList.add("open");
+  document.body.style.overflow="hidden";
+}
+function closeLightbox(){
+  $("lightbox").classList.remove("open");
+  document.body.style.overflow="";
+}
+function stepLightbox(dir){
+  var arr=lbGroup==="ceo"?ceoItems:revItems;
+  lbIndex=(lbIndex+dir+arr.length)%arr.length;
+  updateLightbox();
+}
+function updateLightbox(){
+  var arr=lbGroup==="ceo"?ceoItems:revItems;
+  $("lb-img").src=arr[lbIndex].src;
+  $("lb-cap").textContent=arr[lbIndex].cap;
+}
+document.addEventListener("keydown",function(e){
+  if(!$("lightbox").classList.contains("open"))return;
+  if(e.key==="Escape")closeLightbox();
+  if(e.key==="ArrowLeft")stepLightbox(-1);
+  if(e.key==="ArrowRight")stepLightbox(1);
+});
+
+/* Tabs & Health Calculators */
+document.querySelectorAll(".tab[data-t]").forEach(function(b){
+  b.onclick=function(){
+    document.querySelectorAll(".tab[data-t]").forEach(function(x){x.setAttribute("aria-selected",x===b)});
+    document.querySelectorAll(".panel").forEach(function(p){p.classList.remove("on")});
+    $("p-"+b.dataset.t).classList.add("on");
+  };
+});
+function ok(v){return isFinite(v)&&v>0}
+function bmi(){
+  var h=N("b-h"),w=N("b-w"),r=$("r-bmi");
+  if(!ok(h)||!ok(w)){r.textContent="Please enter both height and weight.";return}
+  var b=w/Math.pow(h/100,2),c=b<18.5?"Underweight":b<25?"Healthy":b<30?"Overweight":"Obese",
+      p=Math.min(98,Math.max(2,(b-12)/(40-12)*100)),
+      lo=18.5*Math.pow(h/100,2),hi=24.9*Math.pow(h/100,2);
+  r.innerHTML='<div class="big">'+b.toFixed(1)+' <span style="font-size:1.1rem">'+c+'</span></div><div class="bar"><i style="left:'+p+'%"></i></div>Healthy weight for your height: '+lo.toFixed(1)+' to '+hi.toFixed(1)+' kg.';
+}
+function cal(){
+  var a=N("c-a"),h=N("c-h"),w=N("c-w"),r=$("r-cal");
+  if(!ok(a)||!ok(h)||!ok(w)){r.textContent="Please fill in age, height and weight.";return}
+  var bmr=10*w+6.25*h-5*a+($("c-g").value=="m"?5:-161),t=bmr*parseFloat($("c-act").value),g=Math.round(t+parseFloat($("c-goal").value));
+  r.innerHTML='<div class="big">'+g+' kcal/day</div>Your goal target. Resting need: '+Math.round(bmr)+' kcal. Maintenance: '+Math.round(t)+' kcal.';
+}
+function pro(){
+  var w=N("p-w"),r=$("r-pro");
+  if(!ok(w)){r.textContent="Please enter your weight.";return}
+  var g=w*parseFloat($("p-g").value);
+  r.innerHTML='<div class="big">'+Math.round(g)+' g/day</div>Spread across 3 to 4 meals, about '+Math.round(g/4)+' to '+Math.round(g/3)+' g each.';
+}
+function wat(){
+  var w=N("w-w"),m=N("w-m")||0,r=$("r-wat");
+  if(!ok(w)){r.textContent="Please enter your weight.";return}
+  var l=w*0.035+m/30*0.35;
+  r.innerHTML='<div class="big">'+l.toFixed(1)+' litres/day</div>About '+Math.round(l*1000/250)+' glasses of 250 ml.';
+}
+
+/* Toast, WhatsApp & Package Pre-fill */
+function toast(t){var e=$("toast");e.textContent=t;e.classList.add("on");setTimeout(function(){e.classList.remove("on")},2600)}
+function send(e,title){
+  e.preventDefault();
+  var f=e.target,m="*"+title+"* - Sujani Tripathy website%0A";
+  new FormData(f).forEach(function(v,k){if(v)m+="%0A"+k+": "+encodeURIComponent(v)});
+  window.open("https://wa.me/919348428597?text="+m,"_blank","noopener");
+  toast("Opening WhatsApp. Press send to share your details.");
+  return false;
+}
+document.querySelectorAll("[data-pk]").forEach(function(a){
+  a.addEventListener("click",function(){
+    var s=document.querySelector('#cf [name="Preferences"]');
+    if(s&&!s.value)s.value="Interested in: "+a.dataset.pk;
+  });
+});
+
+/* Theme Toggle */
+$("th").onclick=function(){
+  var d=document.documentElement,dark=d.dataset.theme?d.dataset.theme=="dark":matchMedia("(prefers-color-scheme:dark)").matches;
+  d.dataset.theme=dark?"light":"dark";
+};
+
+/* Scroll Progress, Header Shadow & Scroll Reveal Animations */
+window.addEventListener("scroll",function(){
+  var doc=document.documentElement;
+  var pct=(doc.scrollTop/(doc.scrollHeight-doc.clientHeight))*100;
+  $("scroll-progress").style.width=Math.min(100,Math.max(0,pct))+"%";
+  $("hdr").classList.toggle("scrolled",doc.scrollTop>20);
+},{passive:true});
+
+var io=new IntersectionObserver(function(entries){
+  entries.forEach(function(entry){
+    if(entry.isIntersecting){
+      entry.target.classList.add("revealed");
+      io.unobserve(entry.target);
+    }
+  });
+},{threshold:0.1,rootMargin:"0px 0px -30px 0px"});
+document.querySelectorAll("[data-reveal]").forEach(function(el){io.observe(el)});
+
+/* Animated Stat Counters */
+var countIo=new IntersectionObserver(function(entries){
+  entries.forEach(function(entry){
+    if(!entry.isIntersecting)return;
+    var el=entry.target,target=parseInt(el.dataset.count,10),suffix=el.dataset.suffix||"";
+    var start=0,dur=1200,t0=performance.now();
+    function tick(now){
+      var p=Math.min(1,(now-t0)/dur),ease=1-Math.pow(1-p,3);
+      var val=Math.round(start+(target-start)*ease);
+      el.textContent=val.toLocaleString("en-IN")+suffix;
+      if(p<1)requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+    countIo.unobserve(el);
+  });
+},{threshold:0.5});
+document.querySelectorAll("[data-count]").forEach(function(el){countIo.observe(el)});
+</script>
+</body>
+</html>
